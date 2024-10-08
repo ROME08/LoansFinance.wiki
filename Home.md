@@ -11,3 +11,5 @@ The two loans used by Bluff Autos are:
 Generate the Amortization Schedule through the application. 
 
 Monthly Payment = Principal Amount + Interest Payment
+
+
