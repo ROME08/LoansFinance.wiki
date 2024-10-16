@@ -12,4 +12,5 @@ Generate the Amortization Schedule through the application.
 
 Monthly Payment = Principal Amount + Interest Payment
 
+Note: This is a fictional company
 
