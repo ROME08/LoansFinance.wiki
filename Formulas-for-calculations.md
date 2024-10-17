@@ -1,3 +1,5 @@
+Loan amortization formulas can vary, but right now we have one formula.
+
 Formula
 P = (LxR) / 1- (1+r)^-n
 
